@@ -1,0 +1,16 @@
+body {
+  scroll-behavior: smooth;
+  
+}
+
+.carousel-item img {
+  height: 90vh;
+  width: 100%;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 10px;
+  padding: 1rem;
+}

@@ -1,0 +1,53 @@
+body {
+  background-color: #0b0b0b;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.gallery-img {
+  width: 100%;
+  height: 300px; 
+  object-fit: cover; 
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.2);
+}
+
+
+main {
+  margin-bottom: 3rem;
+}
+
+
+
+.gallery-grid img:nth-child(2) {
+  grid-row: span 2;
+}
+
+.gallery-grid img:nth-child(5) {
+  grid-column: span 2;
+}
+
+
+@media (max-width: 992px) {
+  .gallery-grid {
+    grid-auto-rows: 180px;
+  }
+}
+
+@media (max-width: 576px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 250px;
+  }
+}
+
+
+footer {
+  color: #bbb;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
